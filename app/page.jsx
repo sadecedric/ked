@@ -5,6 +5,7 @@ import Header from '@/components/Header';
 import ChatBubble from '@/components/ChatBubble';
 import PlatformsCard from '@/components/PlatformsCard';
 import ChatInput from '@/components/ChatInput';
+import VoiceNote from '@/components/VoiceNote';
 import { WELCOME_MESSAGE, QUICK_REPLIES } from '@/lib/config';
 import { sendMessage } from '@/services/chatApi';
 
@@ -75,6 +76,7 @@ export default function Page() {
 
         <main className="flex-1 overflow-y-auto min-h-0 px-3 py-4 space-y-3 scrollbar-thin">
           <ChatBubble sender="assistant" text={WELCOME_MESSAGE} />
+          <div className="pl-1"><VoiceNote src="/welcome.ogg" /></div>
 
           {messages.length === 0 && (
             <div className="space-y-2.5 pt-1">
